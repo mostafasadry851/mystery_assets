@@ -12,5 +12,19 @@
     "author": "الشهيد أيسر الخفاجي",
     "folder": "shahid_kalma",
     "category": "شهداء سرايا السلام"
+  },
+  {
+    "id": 3,
+    "title": "فخر أبيه",
+    "author": "الشهيد علي كريدي",
+    "folder": "fakher_abeh",
+    "category": "شهداء ثورة عاشوراء"
+  },
+  {
+    "id": 4,
+    "title": "إنه من الصالحين",
+    "author": "الشهيد الشيخ ناصر الساعدي",
+    "folder": "anh_man_salhen",
+    "category": "شهداء العراق"
   }
 ]
